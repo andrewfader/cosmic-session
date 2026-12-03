@@ -398,7 +398,7 @@ dependencies = [
 [[package]]
 name = "launch-pad"
 version = "1.0.1"
-source = "git+https://github.com/pop-os/launch-pad#3349902d55c7c51688e7641ab0102b641f118350"
+source = "git+https://github.com/andrewfader/launch-pad?branch=bounded-output-queue#5cd3c9836944e8eb79ba26ea6e09531af18dcc5b"
 dependencies = [
  "libc",
  "log",
